@@ -1,0 +1,7 @@
+{
+  "version": "1.4.1",
+  "date": "2026-05-25",
+  "changes": [
+    "Restore gemini to fash 3.6"
+  ]
+}
